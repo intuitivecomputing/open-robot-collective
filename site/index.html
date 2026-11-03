@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Open robot collective</title>
+    <meta name="description" content="Open-source robots from the Intuitive Computing Laboratory at Johns Hopkins University: M, Lantern, and Plant (coming soon)." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+
+    <!-- Social previews. Absolute URLs: update if the site moves to another domain. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Open robot collective" />
+    <meta property="og:title" content="Open robot collective" />
+    <meta property="og:description" content="Open-source robots from the Intuitive Computing Laboratory at Johns Hopkins University." />
+    <meta property="og:url" content="https://openrobotcollective.com/" />
+    <meta property="og:image" content="https://openrobotcollective.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+<div class="bar"><div class="container">
+    <span aria-current="page">open robot collective</span>
+    <nav aria-label="open robot collective"><ol>
+        <li><a href="https://intuitivecomputing.github.io/M-robot/">vol. 01 · m ↗</a></li>
+        <li><a href="https://intuitivecomputing.github.io/Lantern-robot/">vol. 02 · lantern ↗</a></li>
+        <li><span>vol. 03 · plant · coming soon</span></li>
+    </ol></nav>
+</div></div>
+
+<header class="site-header"><div class="container">
+    <a class="wordmark dot" href="/">open robot collective</a>
+</div></header>
+
+<main class="container">
+    <section class="grid shelf" aria-label="Volumes">
+        <article class="vol open" style="--shell: var(--shell-green)" tabindex="0" aria-label="Volume 01, M">
+            <div class="spine">
+                <span class="dot num">01</span>
+                <span class="spine-title">M</span>
+                <span class="label spine-meta">ra-l 2026</span>
+            </div>
+            <div class="cover">
+                <div class="cover-text">
+                    <h2>A modular, modifiable social robot</h2>
+                    <p class="dot price"><span class="tilde">~</span>$325</p>
+                    <p class="label">usd, in parts</p>
+                    <p class="links"><a href="https://intuitivecomputing.github.io/M-robot/">website ↗</a><a href="https://intuitivecomputing.github.io/M-robot/build-guide">build guide ↗</a></p>
+                </div>
+                <div class="cover-figure">
+                    <img class="side left" src="/images/m-simple.webp" alt="M with a plain pink-and-white shell" />
+                    <img class="main sway" src="/images/m-green.webp" alt="M with a green printed shell" />
+                    <img class="side right" src="/images/m-storyteller.webp" alt="M as a storyteller with a spiky red face frame" />
+                </div>
+            </div>
+        </article>
+
+        <article class="vol" style="--shell: var(--shell-yellow)" tabindex="0" aria-label="Volume 02, Lantern">
+            <div class="spine">
+                <span class="dot num">02</span>
+                <span class="spine-title">Lantern</span>
+                <span class="label spine-meta">hri 2026</span>
+            </div>
+            <div class="cover">
+                <div class="cover-text">
+                    <h2>A minimalist robotic object platform</h2>
+                    <p class="dot price"><span class="tilde">~</span>$40</p>
+                    <p class="label">usd, in parts</p>
+                    <p class="links"><a href="https://intuitivecomputing.github.io/Lantern-robot/">website ↗</a><a href="https://intuitivecomputing.github.io/Lantern-robot/build-guide">build guide ↗</a></p>
+                </div>
+                <div class="cover-figure">
+                    <img class="side left" src="/images/lantern-speaker.webp" alt="Lantern in a striped knit speaker cover" />
+                    <img class="main breathe" src="/images/lantern-yellow.webp" alt="Lantern in a yellow knit cover with googly eyes" />
+                    <img class="side right" src="/images/lantern-lamp.webp" alt="Lantern as a glowing red paper lamp" />
+                </div>
+            </div>
+        </article>
+
+        <article class="vol plant" style="--shell: var(--shell-moss)" tabindex="0" aria-label="Volume 03, Plant, coming soon">
+            <div class="spine">
+                <span class="dot num">03</span>
+                <span class="spine-title">Plant</span>
+                <span class="label spine-meta">coming soon</span>
+            </div>
+            <div class="cover">
+                <div class="cover-text">
+                    <h2>Plant-inspired robots for ambient HRI</h2>
+                </div>
+                <div class="cover-figure">
+                    <span data-sprout></span>
+                </div>
+            </div>
+        </article>
+    </section>
+</main>
+
+<footer class="colophon"><div class="container">
+    <p>open robot collective · intuitive computing laboratory, johns hopkins university</p>
+    <p class="links"><a href="https://intuitivecomputing.github.io/M-robot/">m ↗</a><a href="https://intuitivecomputing.github.io/Lantern-robot/">lantern ↗</a><a href="https://github.com/intuitivecomputing">github ↗</a></p>
+</div></footer>
+
+<script src="/sprout.js"></script>
+<script>
+    // Pull a volume out on hover, focus, or tap; the rest close to their spines.
+    const vols = [...document.querySelectorAll(".vol")];
+    const open = (vol) => {
+        if (vol.classList.contains("open")) return;
+        vols.forEach((v) => v.classList.toggle("open", v === vol));
+        const sprout = vol.querySelector("[data-sprout]");
+        if (sprout) setTimeout(() => growSprout(sprout), 250);
+    };
+    vols.forEach((vol) => {
+        vol.addEventListener("mouseenter", () => open(vol));
+        vol.addEventListener("focus", () => open(vol));
+        vol.addEventListener("click", () => open(vol));
+    });
+</script>
+</body>
+</html>
