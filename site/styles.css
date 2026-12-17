@@ -85,6 +85,7 @@ h2, p { margin: 0; }
 .cover-text h2 { font-size: clamp(32px, 3.2vw, 44px); font-weight: 300; font-style: italic; line-height: 1.08; letter-spacing: -0.015em; max-width: 13ch; }
 .cover-text .price { margin-top: auto; font-size: 72px; line-height: 0.9; }
 .cover-text .links { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; font: 13px var(--mono); }
+.cover-text .variants { margin-top: 8px; }
 /* A family portrait: the main robot centred, two variants behind it. */
 .cover-figure { position: relative; display: flex; align-items: flex-end; justify-content: center; padding: 32px 24px 40px; overflow: hidden; background: var(--shell); }
 .cover-figure img { width: auto; }
