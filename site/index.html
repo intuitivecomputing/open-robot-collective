@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Open robot collective</title>
-    <meta name="description" content="Open-source robots from the Intuitive Computing Laboratory at Johns Hopkins University: M, Lantern, and Plant (coming soon)." />
+    <meta name="description" content="Open-source robots from the Intuitive Computing Laboratory at Johns Hopkins University: M, Lantern, and Plant." />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="/styles.css" />
 
@@ -25,7 +25,7 @@
     <nav aria-label="open robot collective"><ol>
         <li><a href="https://intuitivecomputing.github.io/M-robot/">vol. 01 · m ↗</a></li>
         <li><a href="https://intuitivecomputing.github.io/Lantern-robot/">vol. 02 · lantern ↗</a></li>
-        <li><span>vol. 03 · plant · coming soon</span></li>
+        <li><a href="https://intuitivecomputing.github.io/Plant-robot/">vol. 03 · plant ↗</a></li>
     </ol></nav>
 </div></div>
 
@@ -78,18 +78,23 @@
             </div>
         </article>
 
-        <article class="vol plant" style="--shell: var(--shell-moss)" tabindex="0" aria-label="Volume 03, Plant, coming soon">
+        <article class="vol" style="--shell: var(--shell-moss)" tabindex="0" aria-label="Volume 03, Plant">
             <div class="spine">
                 <span class="dot num">03</span>
                 <span class="spine-title">Plant</span>
-                <span class="label spine-meta">coming soon</span>
+                <span class="label spine-meta">hri 2026</span>
             </div>
             <div class="cover">
                 <div class="cover-text">
                     <h2>Plant-inspired robots for ambient HRI</h2>
+                    <p class="dot price">24</p>
+                    <p class="label">steps, in the build guide</p>
+                    <p class="links"><a href="https://intuitivecomputing.github.io/Plant-robot/">website ↗</a><a href="https://intuitivecomputing.github.io/Plant-robot/build-guide">build guide ↗</a></p>
                 </div>
                 <div class="cover-figure">
-                    <span data-sprout></span>
+                    <img class="side left" src="/images/plant-rest.webp" alt="Snake Plant with its leaves curled down over the pot" />
+                    <img class="main sway" src="/images/plant-snake.webp" alt="Snake Plant: three green leaves rising from a ribbed, round pot" />
+                    <img class="side right" src="/images/plant-pulled.webp" alt="Snake Plant with its three leaves standing upright" />
                 </div>
             </div>
         </article>
@@ -98,18 +103,15 @@
 
 <footer class="colophon"><div class="container">
     <p>open robot collective · intuitive computing laboratory, johns hopkins university</p>
-    <p class="links"><a href="https://intuitivecomputing.github.io/M-robot/">m ↗</a><a href="https://intuitivecomputing.github.io/Lantern-robot/">lantern ↗</a><a href="https://github.com/intuitivecomputing">github ↗</a></p>
+    <p class="links"><a href="https://intuitivecomputing.github.io/M-robot/">m ↗</a><a href="https://intuitivecomputing.github.io/Lantern-robot/">lantern ↗</a><a href="https://intuitivecomputing.github.io/Plant-robot/">plant ↗</a><a href="https://github.com/intuitivecomputing">github ↗</a></p>
 </div></footer>
 
-<script src="/sprout.js"></script>
 <script>
     // Pull a volume out on hover, focus, or tap; the rest close to their spines.
     const vols = [...document.querySelectorAll(".vol")];
     const open = (vol) => {
         if (vol.classList.contains("open")) return;
         vols.forEach((v) => v.classList.toggle("open", v === vol));
-        const sprout = vol.querySelector("[data-sprout]");
-        if (sprout) setTimeout(() => growSprout(sprout), 250);
     };
     vols.forEach((vol) => {
         vol.addEventListener("mouseenter", () => open(vol));

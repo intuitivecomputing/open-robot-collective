@@ -93,12 +93,6 @@ h2, p { margin: 0; }
 .cover-figure .side { position: absolute; bottom: 40px; height: 40%; max-width: 30%; object-fit: contain; }
 .cover-figure .side.left { left: 5%; }
 .cover-figure .side.right { right: 5%; }
-.vol.plant .spine { background: repeating-linear-gradient(135deg, var(--shell) 0 10px, #D9E2C4 10px 11px); }
-.vol.plant .spine-title { font-style: italic; color: var(--toned); }
-
-/* Plant has no photos yet: a sprout drawn in Doto-like dots (sprout.js). */
-.sprout { display: block; width: 58%; margin-bottom: 8px; color: #5C6B3E; }
-.sprout rect { fill: currentColor; }
 
 @media (max-width: 860px) {
     .shelf { flex-direction: column; height: auto; margin-top: 24px; }
@@ -118,7 +112,7 @@ h2, p { margin: 0; }
 .colophon a:hover { color: var(--on-dark); text-decoration: underline; }
 .colophon .links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
 
-/* Lantern breathes; M sways a little. Both stop for reduced motion. */
+/* Lantern breathes; M and Plant sway a little. All stop for reduced motion. */
 @keyframes breathe { 0%, 100% { transform: scale(1, 1); } 45% { transform: scale(1.045, 0.965); } }
 @keyframes sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-1.6deg); } }
 .breathe { transform-origin: 50% 100%; animation: breathe 5.2s ease-in-out infinite; }

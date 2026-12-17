@@ -1,6 +1,6 @@
 # Open robot collective
 
-The landing page for the Intuitive Computing Laboratory's open-source robots: [M](https://intuitivecomputing.github.io/M-robot/), [Lantern](https://intuitivecomputing.github.io/Lantern-robot/), and Plant (coming soon).
+The landing page for the Intuitive Computing Laboratory's open-source robots: [M](https://intuitivecomputing.github.io/M-robot/), [Lantern](https://intuitivecomputing.github.io/Lantern-robot/), and [Plant](https://intuitivecomputing.github.io/Plant-robot/).
 
 Live at https://openrobotcollective.com/.
 
